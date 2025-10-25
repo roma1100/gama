@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+  <title>GamerHolic — интернет-магазин игр</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="progress-bar"></div>
+  
+  <div class="preloader">
+    <div class="loader"></div>
+  </div>
+
+  <header class="header">
+    <div class="brand">
+      <h1>GamerHolic</h1>
+      <p class="tag">Лучшие игры — от барыги</p>
+    </div>
+    
+    <div class="burger-menu" id="burgerMenu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav id="nav">
+      <a href="#home" class="nav-link">Главная</a>
+      <a href="#catalog" class="nav-link">Каталог</a>
+      <a href="#reviews" class="nav-link">Отзывы</a>
+      <a href="#contact" class="nav-link">Контакты</a>
+      <button id="cartBtn" class="nav-btn">Корзина (<span id="cartCount">0</span>)</button>
+    </nav>
+  </header>
+
+  <section class="intro" id="home">
+    <div class="intro-inner">
+      <h2 id="typewriter">Добро пожаловать в GamerHolic</h2>
+      <p>Я - лучший барыга города, любая игра - бери у меня. Безопасная оплата — всё продумано для вашего кайфа.</p>
+      <a href="#catalog" class="cta">Перейти в каталог</a>
+    </div>
+  </section>
+
+  <section class="catalog-section" id="catalog">
+    <div class="catalog-container">
+      <div class="catalog-header">
+        <h3>Каталог игр</h3>
+      </div>
+
+      <main id="products" class="products">
+        <article class="card" data-genre="action" data-id="1">
+          <img src="./images/call.webp" alt="Call of Duty">
+          <h3>Call of Duty</h3>
+          <p>Цена: $50</p>
+          <div class="card-actions">
+            <button class="add-btn" data-id="1">В корзину</button>
+            <button class="primary-btn details-btn" data-id="1">Подробнее</button>
+          </div>
+        </article>
+
+        <article class="card" data-genre="racing" data-id="2">
+          <img src="./images/nfs.webp" alt="Need for Speed">
+          <h3>Need for Speed</h3>
+          <p>Цена: $40</p>
+          <div class="card-actions">
+            <button class="add-btn" data-id="2">В корзину</button>
+            <button class="primary-btn details-btn" data-id="2">Подробнее</button>
+          </div>
+        </article>
+
+        <article class="card" data-genre="rpg" data-id="3">
+          <img src="./images/witcher.webp" alt="The Witcher 3">
+          <h3>The Witcher 3</h3>
+          <p>Цена: $60</p>
+          <div class="card-actions">
+            <button class="add-btn" data-id="3">В корзину</button>
+            <button class="primary-btn details-btn" data-id="3">Подробнее</button>
+          </div>
+        </article>
+
+        <article class="card" data-genre="action" data-id="4">
+          <img src="./images/doom.webp" alt="Doom Eternal">
+          <h3>Doom Eternal</h3>
+          <p>Цена: $55</p>
+          <div class="card-actions">
+            <button class="add-btn" data-id="4">В корзину</button>
+            <button class="primary-btn details-btn" data-id="4">Подробнее</button>
+          </div>
+        </article>
+
+        <article class="card" data-genre="rpg" data-id="5">
+          <img src="./images/cyberpunk.webp" alt="Cyberpunk 2077">
+          <h3>Cyberpunk 2077</h3>
+          <p>Цена: $70</p>
+          <div class="card-actions">
+            <button class="add-btn" data-id="5">В корзину</button>
+            <button class="primary-btn details-btn" data-id="5">Подробнее</button>
+          </div>
+        </article>
+
+        <article class="card" data-genre="racing" data-id="6">
+          <img src="./images/forza.webp" alt="Forza Horizon 5">
+          <h3>Forza Horizon 5</h3>
+          <p>Цена: $65</p>
+          <div class="card-actions">
+            <button class="add-btn" data-id="6">В корзину</button>
+            <button class="primary-btn details-btn" data-id="6">Подробнее</button>
+          </div>
+        </article>
+      </main>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <h3>Отзывы игроков</h3>
+    <div class="review-list">
+      <div class="review">
+        <p>"GamerHolic - местный кракен с самыми низкими ценами"</p>
+        <span>- Иван</span>
+      </div>
+      <div class="review">
+        <p>"Этот сайт буквально заменил мне героин, рекомендую"</p>
+        <span>- Алия</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="contacts" id="contact">
+    <h3>Свяжитесь с нами</h3>
+    <form id="contactForm">
+      <input type="text" placeholder="Ваше имя" name="name" required>
+      <input type="email" placeholder="Email" name="email" required>
+      <textarea placeholder="Сообщение" name="message"></textarea>
+      <button type="submit" class="send-btn">Отправить</button>
+    </form>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <p>2025 GamerHolic. Все права защищены.</p>
+      <small>Контакты: romanchick1100@gmail.com</small>
+    </div>
+  </footer>
+
+  <div id="cartModal" class="cart-modal">
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-content">
+      <button class="cart-close" id="closeCart">&times;</button>
+      <h2>Ваша корзина</h2>
+      <ul id="cartItems" class="cart-items"></ul>
+      <div class="cart-summary">
+        <p id="cartTotal">Итого: $0.00</p>
+        <button id="checkoutBtn" class="primary-btn">Перейти к покупке</button>
+      </div>
+    </aside>
+  </div>
+
+  <div id="checkoutModal" class="modal">
+    <div class="modal-overlay" id="checkoutOverlay"></div>
+    <div class="modal-content">
+      <button class="close" id="closeCheckout">&times;</button>
+      <h2>Оформление заказа</h2>
+      <form id="checkoutForm">
+        <input name="buyerName" type="text" placeholder="Имя и фамилия" required>
+        <input name="phone" type="tel" placeholder="Номер карты" required>
+        <input name="card" type="text" placeholder="CVC" required>
+        <input name="address" type="text" placeholder="ММ/ГГ" required>
+        <div class="checkout-row">
+          <button type="submit" class="primary-btn">Подтвердить покупку</button>
+          <button type="button" id="cancelCheckout" class="ghost-btn">Отмена</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+<script src="./script.js"></script>
+</body>
+</html>
