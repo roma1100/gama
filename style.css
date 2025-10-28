@@ -29,15 +29,15 @@ body::before {
   content: '';
   position: fixed;
   inset: 0;
-  
-  animation: bgPulse 15s ease infinite;
+  background: radial-gradient(circle at center, rgba(255, 140, 0, 0.15), rgba(0, 0, 0, 0.4));
+  animation: bgPulse 10s ease-in-out infinite;
   z-index: 0;
   pointer-events: none;
 }
 
 @keyframes bgPulse {
   0%, 100% { opacity: 1; }
-  50% { opacity: 0.8; }
+  50% { opacity: 0.3; }
 }
 
 
@@ -834,4 +834,5 @@ footer p {
   .cart-content {
     width: 100%;
   }
+
 }
